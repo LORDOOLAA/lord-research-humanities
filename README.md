@@ -1,10 +1,10 @@
 # lord-research-humanities
 
-The full research lifecycle plus the skills a humanities project runs on: source acquisition, close reading of a corpus, and the annotation and citation discipline a primary-source argument needs.
+Seven agent skills for a humanities project, on top of the 128-skill research pipeline: getting sources in, turning PDFs and scans into text that can be quoted, keeping a linked note base over the corpus, and reviewing what that base actually says.
 
-For A project whose evidence is text, image or archive: history, philosophy, linguistics, literature, classics, theology, area studies.
+It is for work whose evidence is a text, an image or an archive: history, philosophy, literature, classics, theology, area studies. There is no experiment and usually no dataset, so the pipeline shifts from measurement to source criticism, and from number checks to citation checks.
 
-This repository is self-contained: 7 field skills plus 128 lifecycle skills, all in `skills/`. It carries the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
+The seven field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The 128 lifecycle skills are the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
 
 ## Start
 
@@ -20,37 +20,39 @@ Then follow the route it prints. If you already have a research question, ideati
 
 ## What this area covers
 
-- Sources: `acquire-sources`, `ingest-source`, `add-to-library` for getting primary and secondary material into one place with its provenance.
-- Working knowledge: `semantic-wiki-review` and `wiki-graph` for a linked note base over the corpus rather than a pile of files.
-- Text extraction: `markitdown` and `liteparse` turn PDFs, scans and office documents into text that can be read closely and quoted accurately.
-- Style and citation: the core's `citation-management`, `citation-audit`, `citation-forensics` and `literature-review` carry reference discipline; no Chicago-style skill is vendored (see below).
+- Sources: `acquire-sources`, `ingest-source` and `add-to-library` get primary and secondary material into one place with its provenance attached.
+- Working knowledge: `semantic-wiki-review` and `wiki-graph` turn the corpus into a linked note base rather than a pile of files, and review it for contradictions and stale claims.
+- Text extraction: `markitdown` and `liteparse` turn PDFs, scans and office documents into text that can be read closely and quoted with a page reference.
+- Reference discipline: the core's `citation-management`, `citation-audit`, `citation-forensics` and `literature-review` carry it; no Chicago-style skill is vendored (see below).
 - Argument and evidence: the core's `open-ended-coding`, `evidence-ledger` and `plain-language-summary` carry annotation and claim tracing.
 
 ## Field skills in this repository (7)
 
 | Skill | What it does |
 |---|---|
-| `acquire-sources` | Use AFTER literature-review and BEFORE ingest-source to obtain the actual PDFs for the A+B graded sources. Auto-downloads Open-Access PDFs into the... |
-| `add-to-library` | Add ONE document (a PDF) directly to the shared master library — outside the project ingest flow. Auto-discovers the bibliographic metadata, VERIFIES... |
-| `ingest-source` | Use when adding a scholarly source (PDF, book chapter, article) to the research project wiki under a specific focus. Produces a focus-driven Source... |
-| `liteparse` | Local document and PDF parsing that returns spatial text with bounding boxes. Use for extracting text from PDFs, DOCX, Office files, and images;... |
-| `markitdown` | Converts heterogeneous documents and selected URIs to Markdown with Microsoft MarkItDown for text analysis, search, and LLM/RAG ingestion. Covers... |
-| `semantic-wiki-review` | Use when the user asks for a *content* review of the wiki — contradictions between pages, outdated claims overtaken by newer sources, weakly... |
-| `wiki-graph` | Use to build and query the knowledge wiki as a graph. Exports an interactive self-contained graph.html plus graph.json / graph.graphml... |
+| `acquire-sources` | Use AFTER literature-review and BEFORE ingest-source to obtain the actual PDFs for the A+B graded sources. |
+| `add-to-library` | Add ONE document (a PDF) directly to the shared master library — outside the project ingest flow. |
+| `ingest-source` | Use when adding a scholarly source (PDF, book chapter, article) to the research project wiki under a specific focus. |
+| `liteparse` | Local document and PDF parsing that returns spatial text with bounding boxes. |
+| `markitdown` | Converts heterogeneous documents and selected URIs to Markdown with Microsoft MarkItDown for text analysis, search, and LLM/RAG ingestion. |
+| `semantic-wiki-review` | Use when the user asks for a *content* review of the wiki — contradictions between pages, outdated claims overtaken by newer sources, weakly supported assertions, missing cross-references that the structural linter cannot detect. |
+| `wiki-graph` | Use to build and query the knowledge wiki as a graph. |
 
 ## What this repository does not cover
 
 - No TEI/XML encoding skill, no palaeography or manuscript-description tooling, no epigraphy.
-- No corpus-linguistics pipeline (tagging, parsing, collocation statistics); `text-classification` lives in the social-science repo.
+- No corpus-linguistics pipeline: tagging, parsing and collocation statistics are not represented in any of the eleven repositories.
 - No language-specific resources for classical or non-English corpora.
 - No style manual: the only Chicago-style skill found was licensed PolyForm Noncommercial, so it was left out.
 
 ## How this pipeline changes for this field
 
-Humanities work changes the pipeline before the design stage. There is usually no experiment, so `capability-profile`'s route sends most projects straight to source work, and the prior-art stage is a source-criticism stage: who wrote this, when, for whom, and what does the archive omit. Evidence is quoted rather than measured, so the checkers shift from `number-audit` to `citation-audit`, `citation-forensics` and `evidence-ledger`, and a quotation that cannot be traced to a page is the equivalent of an untraceable number. Interpretation is the method, which makes the review panel's novelty and section seats more relevant than its statistics seat. The field layer here is thin and honest about it: five research-workflow skills and two text-extraction skills are what could be sourced under a permissive licence. TEI encoding, corpus linguistics and manuscript studies are not represented.
+Humanities work changes the pipeline before the design stage. There is usually no experiment, so `capability-profile`'s route sends most projects straight to source work, and the prior-art stage becomes a source-criticism stage: who wrote this, when, for whom, and what does the archive omit. Evidence is quoted rather than measured, so the checkers shift from `number-audit` to `citation-audit`, `citation-forensics` and `evidence-ledger`; a quotation that cannot be traced to a page is the equivalent of an untraceable number. Interpretation is the method, which makes the review panel's novelty and section seats more relevant than its statistics seat.
 
-## Licence
+The field layer is thin and honest about it: five research-workflow skills and two text-extraction skills are what could be sourced under a permissive licence. TEI encoding, corpus linguistics and manuscript studies are not represented.
 
-MIT for the pipeline and for everything written for this repository (`LICENSE`, Copyright 2026 Adel Abbas). The vendored skills keep their own licences: 7 MIT for the 7 field skills, and MIT or Apache-2.0 for the lifecycle skills, each recorded in `CREDITS.md` and `upstream.lock`, with `ORIGIN.md` and `LICENSE-UPSTREAM` in every vendored folder. Nothing vendored has been modified.
+## Licence and credits
+
+MIT for the 21 skills written for the pipeline and for everything written for this repository (`LICENSE`, Copyright 2026 Adel Abbas). The vendored skills keep their own licences: MIT for all seven field skills here, and MIT or Apache-2.0 across the lifecycle layer. Each is recorded with its upstream commit in `CREDITS.md` and `upstream.lock`, and every vendored folder carries `ORIGIN.md` and `LICENSE-UPSTREAM`. Nothing vendored has been modified.
 
 Changes to this repository are listed in `CHANGELOG.md`.

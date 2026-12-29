@@ -1,10 +1,10 @@
 # lord-research-humanities
 
-Seven agent skills for a humanities project, on top of the 128-skill research pipeline: getting sources in, turning PDFs and scans into text that can be quoted, keeping a linked note base over the corpus, and reviewing what that base actually says.
+Seven agent skills for a humanities project, on top of the shared research pipeline: getting sources in, turning PDFs and scans into text that can be quoted, keeping a linked note base over the corpus, and reviewing what that base actually says.
 
 It is for work whose evidence is a text, an image or an archive: history, philosophy, literature, classics, theology, area studies. There is no experiment and usually no dataset, so the pipeline shifts from measurement to source criticism, and from number checks to citation checks.
 
-The seven field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The 128 lifecycle skills are the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
+The seven field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The lifecycle skills are the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
 
 ## Start
 

@@ -4,7 +4,7 @@ Everything in `skills/` is either third-party open-source work copied in unchang
 
 Pinned 2026-12-28. Machine-readable version: `upstream.lock`.
 
-**142 vendored skills from 35 repositories, plus 21 skills written here.** 7 of the vendored skills are the field layer added for this area, from `K-Dense-AI/scientific-agent-skills` at `e4e38c16181e`; `leiverkus/research-superpowers` at `c3cd55e81837`. The review panel additionally runs 3 vendored engines from `OIerYangJZ/Science-Skill`, listed with the shared material at the end of the table.
+**142 vendored skills from 35 repositories, plus 24 skills written here.** 7 of the vendored skills are the field layer added for this area, from `K-Dense-AI/scientific-agent-skills` at `e4e38c16181e`; `leiverkus/research-superpowers` at `c3cd55e81837`. The review panel additionally runs 3 vendored engines from `OIerYangJZ/Science-Skill`, listed with the shared material at the end of the table.
 
 ## Vendored skills and shared material
 | Path | Repository | Path in that repo | Commit | Licence | Checked |
